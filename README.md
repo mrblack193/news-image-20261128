@@ -12,10 +12,12 @@ that day.
 
 ## Design
 
-A richer magazine front page in deep navy, warm cream, red and gold:
-a dominant Ukraine lead with a navy key-facts box, a log-scale bar
-chart of the day's verified figures beside a regions-at-a-glance
-panel, a six-story lower grid, and a navy "Also today" ticker.
+A magazine-cover front page in deep navy, warm cream, red and gold:
+a full-bleed navy masthead, a drawn night-sky lead panel with a city
+skyline, drone silhouettes and searchlights for the Ukraine lead,
+key-facts and cover-line rails, a verified-numbers chart beside a
+dotted locations map, a six-story grid, and a navy "Also today"
+ticker.
 
 ## Sources and verification
 
