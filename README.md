@@ -12,14 +12,19 @@ that day.
 
 ## Design
 
-A premium magazine-cover front page in deep navy, warm cream, red and
-gold: a full-bleed navy masthead with gold rules, a cinematic
-generated lead artwork (a night skyline under drone silhouettes and
-searchlight beams, labelled "Illustration") carrying the Ukraine
-headline over a dark gradient, a drop-cap lead summary with a pull
-quote, key-facts and cover-line rails, a verified-numbers chart
-beside a dotted locations map with fanned-out labels, a six-story
-grid, and a navy "Also today" ticker.
+A template-breaking magazine cover in deep navy, warm cream, red and
+gold: the cinematic lead artwork (a night skyline under drone
+silhouettes and searchlight beams, labelled as an editorial
+illustration) runs full-bleed across the top of the page and ends in
+a diagonal torn-paper edge. The masthead overlaps the artwork, a
+vertical date spine runs down the left edge, and a circular date
+badge sits at top right. The Ukraine headline is set huge over the
+artwork's lower gradient, with the lead summary and pull quote in an
+ivory panel straddling the tear. Three cover-line cards stagger down
+the right side, four verified figures ride the diagonal as circular
+stat badges, and the six secondary stories sit in staggered columns
+above the "Also today" ticker. The stories and figures are the same
+verified set drawn from AP, Reuters, AFP and Al Jazeera reporting.
 
 ## Sources and verification
 
