@@ -12,12 +12,14 @@ that day.
 
 ## Design
 
-A magazine-cover front page in deep navy, warm cream, red and gold:
-a full-bleed navy masthead, a drawn night-sky lead panel with a city
-skyline, drone silhouettes and searchlights for the Ukraine lead,
-key-facts and cover-line rails, a verified-numbers chart beside a
-dotted locations map, a six-story grid, and a navy "Also today"
-ticker.
+A premium magazine-cover front page in deep navy, warm cream, red and
+gold: a full-bleed navy masthead with gold rules, a cinematic
+generated lead artwork (a night skyline under drone silhouettes and
+searchlight beams, labelled "Illustration") carrying the Ukraine
+headline over a dark gradient, a drop-cap lead summary with a pull
+quote, key-facts and cover-line rails, a verified-numbers chart
+beside a dotted locations map with fanned-out labels, a six-story
+grid, and a navy "Also today" ticker.
 
 ## Sources and verification
 
