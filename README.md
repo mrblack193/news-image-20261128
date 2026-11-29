@@ -12,9 +12,10 @@ that day.
 
 ## Design
 
-A restrained editorial front page: serif headlines, red region kickers,
-a navy statistics band and generous whitespace, arranged so the lead
-story carries the page and the supporting stories stay easy to scan.
+A richer magazine front page in deep navy, warm cream, red and gold:
+a dominant Ukraine lead with a navy key-facts box, a log-scale bar
+chart of the day's verified figures beside a regions-at-a-glance
+panel, a six-story lower grid, and a navy "Also today" ticker.
 
 ## Sources and verification
 
