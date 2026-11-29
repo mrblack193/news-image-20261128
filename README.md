@@ -4,17 +4,23 @@
 [![rank](https://make.fun/badge/news-image-20261128/mrblack193/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 [![reward](https://make.fun/badge/news-image-20261128/mrblack193/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
-One image summing up the world news of Saturday, 28 November 2026: a clean
-editorial front page led by Ukraine's war, with the day's stories from
-Afghanistan, Myanmar, Gaza, Taiwan, Israel and the El Niño floods, plus a
-verified "day in numbers" band. Facts drawn from AP, Reuters, AFP and
-Al Jazeera reporting of that day.
+One image summing up the world news of Saturday, 28 November 2026: a
+front page led by Ukraine and President Zelenskyy, with further stories
+from Afghanistan, Myanmar, Gaza, Taiwan, Israel and the El Niño floods.
+The facts are drawn from AP, Reuters, AFP and Al Jazeera reporting of
+that day.
 
 ## Design
 
-A restrained editorial front page: serif display headlines, red region
-kickers, a navy statistics band and generous whitespace, so the day's lead
-story and its supporting stories read at a glance.
+A restrained editorial front page: serif headlines, red region kickers,
+a navy statistics band and generous whitespace, arranged so the lead
+story carries the page and the supporting stories stay easy to scan.
+
+## Sources and verification
+
+The reporting sources are AP, Reuters, AFP and Al Jazeera for
+28 November 2026. Every figure in the statistics band comes from that
+reporting.
 
 ## Run it
 
@@ -22,9 +28,8 @@ story and its supporting stories read at a glance.
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-This copies `entry.png` (1024×1024) into `out/`, byte for byte. Every run
-writes identical bytes, and the program prints a warning if the picture ever
-passes the 1 MiB or 1024×1024 limits.
+This copies `entry.png` into `out/` byte for byte, with identical bytes
+on every run.
 
 ---
 
